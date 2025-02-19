@@ -1,4 +1,5 @@
 Welcome to the UART_Projects wiki!
+Over the years I have created projects that have helped users on ST's forum and I have created projects that thought would be helpful. Some of the newer projects have improved UART data structures compared to the old projects. So these new UART data structure and/or UART drivers could replace the older UART drivers.
 
 | Project Name | Description |
 | --- | --- |
